@@ -6,8 +6,8 @@ from buttons import menu_btn, register_menu_btn, delete_history_btn, app_btn # �
 from func_ai import communication_groq # импортируем из файла <func_ai> функции которые были созданы в данном файле <communication_groq>
 from db_grade import save_grade_info, get_grade_info_db, save_history_info, get_history_by_chat_id, delete_history_info # импортируем из файла <db_grade> функции которые были созданы в данном файле <save_users_info, get_users_info_db, save_history_info, get_history_by_chat_id, delete_history_info>
 from get_db_users_data import authorization_users, register_users # импортируем из файла <get_db_users_data> функции которые были созданы в данном файле <authorization_users, register_users>
-from func_app_users import open_telegram, open_steam, open_google, open_conductor, open_PyCharm, open_zona, open_yandex_music
-from func_settings import off_comp, reboot_comp, sleep_comp, turn_off_after_a_while, cancel_off_comp
+from func_app_users import open_telegram, open_steam, open_google, open_conductor, open_PyCharm, open_zona, open_yandex_music # импортируем из файла <func_app_users> функции которые были созданы в данном файле <open_telegram, open_steam, open_google, open_conductor, open_PyCharm, open_zona, open_yandex_music>
+from func_settings import off_comp, reboot_comp, sleep_comp, turn_off_after_a_while, cancel_off_comp  # импортируем из файла <func_settings> функции которые были созданы в данном файле <off_comp, reboot_comp, sleep_comp, turn_off_after_a_while, cancel_off_comp>
 
 load_dotenv() # Читаем файл .env и загружает данные в систему
 token = os.getenv('TOKEN_BOT') # создаем переменную token используем и присваиваем ей значение TOKEN полученного из файла .env
