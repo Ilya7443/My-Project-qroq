@@ -1,25 +1,35 @@
 # 🤖 Telegram AI Assistant — Groq API
 
-Telegram-бот на Python, объединяющий возможности искусственного интеллекта и управление Windows-компьютером через Telegram.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/fd1635b4-6298-4835-a8e0-49b263694887" alt="Telegram AI Assistant" width="850">
+</p>
 
+<p align="center">
+  <b>Умный Telegram-бот с искусственным интеллектом и возможностью управления Windows-компьютером.</b>
+</p>
 
-<img width="1920" height="1080" alt="tg-bot_image" src="https://github.com/user-attachments/assets/fd1635b4-6298-4835-a8e0-49b263694887" />
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Telegram-Bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white">
+  <img src="https://img.shields.io/badge/Groq-API-F55036?style=for-the-badge&logo=groq&logoColor=white">
+  <img src="https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
+</p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Development-orange?style=flat-square">
+  <img src="https://img.shields.io/github/repo-size/Ilya7443/My-Project-qroq?style=flat-square&label=Repository%20size">
+  <img src="https://img.shields.io/github/last-commit/Ilya7443/My-Project-qroq?style=flat-square&label=Last%20commit">
+  <img src="https://img.shields.io/github/stars/Ilya7443/My-Project-qroq?style=flat-square&label=Stars">
+  <img src="https://img.shields.io/github/forks/Ilya7443/My-Project-qroq?style=flat-square&label=Forks">
+</p>
 
-![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Telegram](https://img.shields.io/badge/Telegram-Bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-API-F55036?style=for-the-badge&logo=groq&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Development-orange?style=for-the-badge)
+---
 
-![GitHub repo size](https://img.shields.io/github/repo-size/Ilya7443/My-Project-qroq?style=flat-square)
-![GitHub last commit](https://img.shields.io/github/last-commit/Ilya7443/My-Project-qroq?style=flat-square)
-![GitHub stars](https://img.shields.io/github/stars/Ilya7443/My-Project-qroq?style=flat-square)
-![GitHub forks](https://img.shields.io/github/forks/Ilya7443/My-Project-qroq?style=flat-square)  
+## 📖 О проекте
 
+**Telegram AI Assistant** — проект на Python, объединяющий возможности искусственного интеллекта и инструменты удалённого управления Windows-компьютером через Telegram.
 
-
-Проект использует **Groq API** для генерации ответов ИИ, **SQLite3** для хранения пользовательских данных и истории запросов, а также `pyTelegramBotAPI` для взаимодействия с Telegram Bot API.
+Для генерации ответов используется **Groq API**, для хранения пользовательских данных и истории общения — **SQLite3**, а взаимодействие с Telegram реализовано с помощью библиотеки **pyTelegramBotAPI**.
 
 ## ✨ Возможности
 
@@ -28,58 +38,63 @@ Telegram-бот на Python, объединяющий возможности и�
 - Генерация ответов на русском языке.
 - Помощь с программированием, текстами и повседневными вопросами.
 
-### 👤 Пользователи
+### 👤 Управление пользователями
 - Регистрация новых пользователей.
 - Авторизация существующих пользователей.
 - Хранение пользовательских данных в SQLite3.
 
-### 💬 История запросов
+### 💬 История общения
 - Сохранение вопросов и ответов ИИ.
 - Просмотр последних 10 запросов.
 - Очистка истории сообщений.
 
-### 🖥️ Управление компьютером
-- Открытие установленных приложений.
+### 🖥️ Управление Windows
+- Запуск установленных приложений.
 - Выключение компьютера.
-- Перезагрузка компьютера.
-- Выключение компьютера через заданное время.
+- Перезагрузка системы.
+- Настройка отложенного выключения.
 - Отмена запланированного выключения.
 - Перевод компьютера в спящий режим.
 
 ### ⭐ Обратная связь
-- Возможность оставить оценку Telegram-боту.
-- Сохранение отзывов в базе данных.
+- Возможность оценить работу бота.
+- Сохранение пользовательских отзывов.
 
-## 🛠️ Используемые технологии
+---
+
+## 🛠️ Технологический стек
 
 | Технология | Назначение |
-|---|---|
-| Python | Основной язык программирования |
-| pyTelegramBotAPI | Работа с Telegram Bot API |
-| Groq API | Генерация ответов искусственного интеллекта |
-| SQLite3 | Хранение данных пользователей и истории |
-| python-dotenv | Загрузка переменных окружения |
-| OS / Subprocess | Управление Windows и запуск приложений |
+|:---|:---|
+| 🐍 Python | Основной язык программирования |
+| 🤖 pyTelegramBotAPI | Взаимодействие с Telegram Bot API |
+| 🧠 Groq API | Генерация ответов искусственного интеллекта |
+| 🗄️ SQLite3 | Локальное хранение данных |
+| ⚙️ python-dotenv | Работа с переменными окружения |
+| 💻 OS / Subprocess | Управление Windows и запуск приложений |
+
+---
 
 ## 📁 Структура проекта
 
 ```text
 My-Project-qroq/
 │
-├── run.py                  # Главный файл запуска Telegram-бота
-├── func_ai.py              # Взаимодействие с Groq API
-├── buttons.py              # Создание кнопок и клавиатур Telegram
-├── db_grade.py             # Работа с оценками и историей запросов
-├── func_app_users.py       # Открытие установленных приложений
+├── run.py                  # Главный файл запуска бота
+├── func_ai.py              # Работа с Groq API
+├── buttons.py              # Кнопки и клавиатуры Telegram
+├── db_grade.py             # Оценки и история запросов
+├── func_app_users.py       # Запуск приложений Windows
 ├── func_settings.py        # Управление питанием компьютера
-├── get_db_users_data.py    # Регистрация и авторизация пользователей
+├── get_db_users_data.py    # Регистрация и авторизация
 │
-├── tg-bot_image.jpg        # Изображение для приветственного сообщения
-├── data_users.db           # База данных SQLite3 (создаётся при работе)
+├── tg-bot_image.jpg        # Изображение Telegram-бота
 ├── .env                    # Переменные окружения
 ├── .gitignore              # Исключения Git
 └── README.md               # Документация проекта
 ```
+
+---
 
 ## ⚙️ Установка и настройка
 
@@ -87,11 +102,6 @@ My-Project-qroq/
 
 ```bash
 git clone https://github.com/Ilya7443/My-Project-qroq.git
-```
-
-Переходим в папку проекта:
-
-```bash
 cd My-Project-qroq
 ```
 
@@ -104,19 +114,17 @@ python -m venv venv
 Активация виртуального окружения:
 
 **Windows:**
-
 ```bash
 venv\Scripts\activate
 ```
 
 **Linux / macOS:**
-
 ```bash
 source venv/bin/activate
 ```
 
-> [!warning]
-> Функции управления питанием и открытия приложений рассчитаны на Windows. Для полноценной работы этих возможностей рекомендуется запускать проект на Windows.
+> [!IMPORTANT]
+> Функции управления питанием и запуска приложений рассчитаны на Windows. Для полноценного использования этих возможностей запускайте проект на Windows.
 
 ### 3. Установка зависимостей
 
@@ -126,93 +134,16 @@ pip install pyTelegramBotAPI python-dotenv groq
 
 ### 4. Получение API-ключей
 
-Для работы проекта необходимо получить два ключа.
+Для работы проекта необходимы два ключа.
 
 **Telegram Bot Token**
 
-1. Откройте [@BotFather](https://t.me/BotFather).
+1. Перейдите к [@BotFather](https://t.me/BotFather).
 2. Отправьте команду `/newbot`.
-3. Создайте своего Telegram-бота.
+3. Создайте Telegram-бота.
 4. Сохраните полученный токен.
 
 **Groq API Key**
 
-1. Перейдите в [Groq Console](https://console.groq.com/keys).
-2. Войдите в аккаунт.
-3. Создайте новый API-ключ.
-4. Сохраните его.
-
-### 5. Настройка переменных окружения
-
-В корневой папке проекта создайте файл `.env`:
-
-```env
-TOKEN_BOT=ваш_токен_telegram_бота
-GROQ_API_KEY=ваш_ключ_groq_api
-```
-
-> [!warning]
-> Не публикуйте файл `.env` и не передавайте API-ключи третьим лицам. Убедитесь, что `.env` добавлен в `.gitignore`.
-
-### 6. Настройка приложений Windows
-
-В файле `func_app_users.py` указаны пути к приложениям, которые бот может запускать.
-
-Если приложения установлены в других директориях, необходимо изменить соответствующие пути в функциях открытия программ.
-
-## 🚀 Запуск проекта
-
-После выполнения всех шагов запустите главную программу:
-
-```bash
-python run.py
-```
-
-Откройте своего Telegram-бота и отправьте команду:
-
-```text
-/start
-```
-
-## 🗄️ База данных
-
-Проект использует SQLite3 для локального хранения информации.
-
-Основные таблицы:
-
-| Таблица | Назначение |
-|---|---|
-| `users` | Данные зарегистрированных пользователей |
-| `grade` | Оценки и отзывы пользователей |
-| `history` | История запросов и ответов ИИ |
-
-База данных `data_users.db` используется для хранения этих данных.
-
-## 📌 Команды Telegram-бота
-
-| Команда | Описание |
-|---|---|
-| `/start` | Запуск бота и отображение главного меню |
-| `/help` | Информация о технической поддержке |
-| `/about` | Информация о возможностях бота |
-| `/history` | Просмотр истории запросов |
-| `/grade` | Оценка Telegram-бота |
-
-## 🔒 Безопасность
-
-- API-ключи хранятся в переменных окружения.
-- Данные пользователей сохраняются в локальной базе SQLite3.
-- Для SQL-запросов с пользовательскими значениями используются параметры.
-
-**Важно:** перед использованием проекта в публичной среде рекомендуется дополнительно реализовать хеширование паролей пользователей и проверить ограничения доступа к функциям управления компьютером.
-
-## 👨‍💻 Автор
-
-**Ilya7443**
-
-- GitHub: [@Ilya7443](https://github.com/Ilya7443)
-- Repository: [My-Project-qroq](https://github.com/Ilya7443/My-Project-qroq)
-
----
-
-*Проект создан в учебных целях для изучения Python, Telegram Bot API, работы с внешними API и базами данных SQLite3.*
+1. Откройте [Groq Console](https://console.groq.com/keys).
+2. Авторизуйтесь.
