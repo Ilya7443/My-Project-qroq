@@ -1,5 +1,10 @@
+# Файл отвечает за работу с регистрацией и авторизацией пользователей через базу данных SQLite (data_users.db).
+# Содержит функции для создания таблицы пользователей, проверки учётных данных
+# при входе и регистрации новых пользователей с проверкой уникальности имени.
+
 import sqlite3
 
+# Создаёт таблицу users для хранения данных зарегистрированных пользователей.
 def create_table_users():
     db = sqlite3.connect('data_users.db')
     cursor = db.cursor()
@@ -14,9 +19,9 @@ def create_table_users():
     ''')
     db.commit()
     db.close()
-# create_table_users()
 
 
+# Проверяет логин и пароль пользователя при авторизации.
 def authorization_users(username, password):
     db = sqlite3.connect('data_users.db')
     cursor = db.cursor()
@@ -26,6 +31,8 @@ def authorization_users(username, password):
     db.close()
     return result
 
+
+# Регистрирует нового пользователя, проверяет занятость имени и сохраняет его данные.
 def register_users(chat_id, username, password):
     db = sqlite3.connect('data_users.db')
     cursor = db.cursor()

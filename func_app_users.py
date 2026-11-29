@@ -1,3 +1,7 @@
+# Файл содержит функции для запуска установленных приложений на Windows-компьютере.
+# Использует системные пути к исполняемым файлам и модуль subprocess для запуска
+# Telegram, Google Chrome, Steam, Проводника, PyCharm, Zona и Яндекс Музыки.
+
 import os
 import subprocess
 

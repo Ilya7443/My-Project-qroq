@@ -1,3 +1,7 @@
+# Файл содержит функции для создания и настройки клавиатур Telegram-бота:
+# главного меню, авторизации и регистрации, управления историей запросов,
+# а также кнопок для запуска приложений на компьютере.
+
 from telebot.types import ReplyKeyboardMarkup, KeyboardButton
 from telebot.types import  InlineKeyboardMarkup, InlineKeyboardButton
 

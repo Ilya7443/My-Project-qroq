@@ -1,6 +1,10 @@
-import sqlite3
-# Создание таблицы для команды grade и для добавления значений
+# Файл отвечает за работу с базой данных SQLite (data_users.db).
+# Содержит функции для создания таблиц, сохранения, получения и удаления
+# отзывов пользователей и истории запросов к искусственному интеллекту.
 
+import sqlite3
+
+# Создаёт таблицу grade для хранения отзывов пользователей.
 def create_table_grade():
     db = sqlite3.connect('data_users.db')
     cursor = db.cursor()
@@ -15,8 +19,9 @@ def create_table_grade():
     ''')
     db.commit()
     db.close()
-# create_table_grade()
 
+
+# Сохраняет отзыв пользователя в таблицу grade.
 def save_grade_info(chat_id, username, grade):
     db = sqlite3.connect('data_users.db')
     cursor = db.cursor()
@@ -24,7 +29,7 @@ def save_grade_info(chat_id, username, grade):
     db.commit()
     db.close()
 
-
+# Получает список отзывов с ID и датой создания.
 def get_grade_info_db():
     db = sqlite3.connect('data_users.db')
     cursor = db.cursor()
@@ -35,13 +40,7 @@ def get_grade_info_db():
 
 
 
-
-
-
-
-
-
-
+# Создаёт таблицу history для хранения истории запросов к ИИ.
 def create_table_history():
     db = sqlite3.connect('data_users.db')
     cursor = db.cursor()
@@ -56,9 +55,10 @@ def create_table_history():
     ''')
     db.commit()
     db.close()
-create_table_history()
 
 
+
+# Сохраняет запрос пользователя и полученный ответ ИИ в историю.
 def save_history_info(chat_id, text, result):
     db = sqlite3.connect('data_users.db')
     cursor = db.cursor()
@@ -67,7 +67,7 @@ def save_history_info(chat_id, text, result):
     db.commit()
     db.close()
 
-
+# Получает последние 10 запросов пользователя по chat_id.
 def get_history_by_chat_id(chat_id):
     db = sqlite3.connect('data_users.db')
     cursor = db.cursor()
@@ -78,7 +78,7 @@ def get_history_by_chat_id(chat_id):
     db.close()
     return history
 
-
+# Удаляет всю историю запросов конкретного пользователя.
 def delete_history_info(chat_id):
     db = sqlite3.connect('data_users.db')
     cursor = db.cursor()

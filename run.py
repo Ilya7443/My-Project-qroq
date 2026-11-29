@@ -4,8 +4,8 @@ from dotenv import load_dotenv # импортируем библиотеку <do
 import os # импортируем библиотеку <os>
 from buttons import menu_btn, register_menu_btn, delete_history_btn, app_btn # импортируем из файла <buttons> функции которые были созданы в данном файле <menu_btn, register_menu_btn, delete_history_btn, app_users>
 from func_ai import communication_groq # импортируем из файла <func_ai> функции которые были созданы в данном файле <communication_groq>
-from db_grade import save_grade_info, get_grade_info_db, save_history_info, get_history_by_chat_id, delete_history_info # импортируем из файла <db_grade> функции которые были созданы в данном файле <save_users_info, get_users_info_db, save_history_info, get_history_by_chat_id, delete_history_info>
-from get_db_users_data import authorization_users, register_users # импортируем из файла <get_db_users_data> функции которые были созданы в данном файле <authorization_users, register_users>
+from db_grade import create_table_grade, save_grade_info, get_grade_info_db, create_table_history, save_history_info, get_history_by_chat_id, delete_history_info # импортируем из файла <db_grade> функции которые были созданы в данном файле <create_table_grade, save_users_info, get_users_info_db, create_table_history, save_history_info, get_history_by_chat_id, delete_history_info>
+from get_db_users_data import create_table_users, authorization_users, register_users # импортируем из файла <get_db_users_data> функции которые были созданы в данном файле <create_table_users, authorization_users, register_users>
 from func_app_users import open_telegram, open_steam, open_google, open_conductor, open_PyCharm, open_zona, open_yandex_music # импортируем из файла <func_app_users> функции которые были созданы в данном файле <open_telegram, open_steam, open_google, open_conductor, open_PyCharm, open_zona, open_yandex_music>
 from func_settings import off_comp, reboot_comp, sleep_comp, turn_off_after_a_while, cancel_off_comp  # импортируем из файла <func_settings> функции которые были созданы в данном файле <off_comp, reboot_comp, sleep_comp, turn_off_after_a_while, cancel_off_comp>
 
@@ -161,7 +161,8 @@ def open_app_user(message: Message): # Создаем функции и пере
 
 @bot.callback_query_handler(lambda call: 'app' in call.data) # Создаем декаратор и проверям нажата ли соотвествующая кнопка
 def get_open_telegram(call: CallbackQuery): # создаение функции и передача сигналов о нажатии кнопки
-    _, key, value = call.data.split('_') # создаем три переменны <_, key, value> в переменную <_> попадает app, в переменную <key> попадает соотвествующий префикс, в переменную <value> попадает соотвествующие название приложения
+    _, key, value = call.data.split('_')# создаем три переменны <_, key, value> в переменную <_> попадает app, в переменную <key> попадает соотвествующий префикс, в переменную <value> попадает соотвествующие название приложения
+    print(_, key, value)
     chat_id = call.message.chat.id # получения id чата где была нажата кнопка
     msg_id = call.message.message_id # получения id сообщения где была нажата кнопка
     bot.edit_message_text(chat_id=chat_id, message_id=msg_id, text='Открываем') # Изменяем сообщения когда была нажата соотвествующая кнопка
@@ -328,9 +329,9 @@ def get_grade(message: Message, username): # Создаем функции и п
 
     bot.send_message(chat_id, result, reply_markup=ReplyKeyboardRemove()) # отправляем текст которые был получен в переменную <result> пользователю
 
-
-
-
+create_table_users()
+create_table_grade()
+create_table_history()
 
 
 bot.infinity_polling() # запуск бота в бесконечном цикле, перехватывает сетевые ошибки, делает паузу и продолжает работу без падения скрипта.
