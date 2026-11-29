@@ -50,6 +50,43 @@ Telegram-бот на Python, объединяющий возможности и�
 
 **Модель ИИ:** `openai/gpt-oss-120b`
 
+## 📦 Дополнительные файлы
+
+| Файл | Описание |
+|---|---|
+| `requirements.txt` | Содержит список необходимых Python-библиотек и их версий для установки зависимостей проекта. |
+| `.env.example` | Шаблон файла с переменными окружения, содержащий названия необходимых ключей для работы бота. |
+
+### 📄 requirements.txt
+
+В файле указаны используемые библиотеки и их версии:
+
+```text
+pyTelegramBotAPI==4.37.1
+python-dotenv==1.2.4
+groq==1.7.0
+```
+
+Для установки всех зависимостей используется команда:
+
+```bash
+pip install -r requirements.txt
+```
+
+### ⚙️ .env.example
+
+Файл содержит шаблон переменных окружения:
+
+```env
+TOKEN_BOT=
+GROQ_API_KEY=
+```
+
+На его основе необходимо создать файл `.env` и указать собственные ключи:
+
+- `TOKEN_BOT` — токен Telegram-бота, полученный у [@BotFather](https://t.me/BotFather).
+- `GROQ_API_KEY` — API-ключ Groq, который можно получить в [Groq Console](https://console.groq.com/keys).
+
 ## 🚀 Установка и запуск
 
 ### 1. Клонирование репозитория
@@ -90,9 +127,6 @@ pip install -r requirements.txt
 TOKEN_BOT=your_telegram_bot_token
 GROQ_API_KEY=your_groq_api_key
 ```
-
-- `TOKEN_BOT` — токен Telegram-бота, полученный у [@BotFather](https://t.me/BotFather).
-- `GROQ_API_KEY` — API-ключ Groq, который можно получить в [Groq Console](https://console.groq.com/keys).
 
 ### 5. Запуск бота
 
@@ -140,10 +174,4 @@ python run.py
 
 ---
 
-<p align="center">
-  ⭐ Если проект оказался интересным, поставьте звезду репозиторию!
-</p>
-
-<p align="center">
-  <i>Создано с ❤️ на Python</i>
-</p>
+<p align
