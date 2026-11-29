@@ -72,7 +72,7 @@ def get_history_by_chat_id(chat_id):
     db = sqlite3.connect('data_users.db')
     cursor = db.cursor()
     cursor.execute('''
-    SELECT * FROM history WHERE chat_id = ? LIMIT 10
+    SELECT * FROM history WHERE chat_id = ? ORDER BY DESC LIMIT 10
     ''', (chat_id,))
     history = cursor.fetchall()
     db.close()

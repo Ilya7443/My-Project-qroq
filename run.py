@@ -13,6 +13,9 @@ load_dotenv() # Читаем файл .env и загружает данные в
 token = os.getenv('TOKEN_BOT') # создаем переменную token используем и присваиваем ей значение TOKEN полученного из файла .env
 bot = TeleBot(token) # создаем переменную bot и передаем классу TeleBot токен которые был получен из файла .env
 
+create_table_users() # автоматическое создание таблицы users
+create_table_grade() # автоматическое создание таблицы grade
+create_table_history() # автоматическое создание таблицы history
 
 # ================== Начать работу ==========================
 @bot.message_handler(commands=['start', 'help', 'about', 'history']) # Создаем декаратор и указываем на что он будет реагировать на команды <start, help, about, history>
@@ -328,10 +331,6 @@ def get_grade(message: Message, username): # Создаем функции и п
         result = 'Произошла ошибка при сохранении данных.' # в переменную <result> присваиваем соотвествующий текст
 
     bot.send_message(chat_id, result, reply_markup=ReplyKeyboardRemove()) # отправляем текст которые был получен в переменную <result> пользователю
-
-create_table_users()
-create_table_grade()
-create_table_history()
 
 
 bot.infinity_polling() # запуск бота в бесконечном цикле, перехватывает сетевые ошибки, делает паузу и продолжает работу без падения скрипта.
