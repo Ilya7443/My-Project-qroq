@@ -52,9 +52,14 @@ GROQ_API_KEY=ваш_ключ_от_Groq_Console
   * **Где используется:** `db_grade.py` и `func_settings.py`.
   * **Как создать:** проверьте внутри этих файлов имена подключаемых `.db`-файлов (они могут записываться в отдельную базу или в общую `data_users.db`) и убедитесь, что при запуске выполняются SQL-запросы создания таблиц.
 
-### 4. Установить виртуальное окружение и зависимости
+### 4. Установить виртуальное окружение и необходимые библиотеки
 
-Создайте виртуальное окружение (рекомендуется Python 3.11–3.14) и установите библиотеки:
+Для работы бота необходимо установить три основные библиотеки:
+* **`pyTelegramBotAPI`** (`telebot`) — для работы с Telegram Bot API.
+* **`python-dotenv`** — для загрузки ключей из файла `.env`.
+* **`groq`** — официальный клиент для работы с Groq API.
+
+Создайте виртуальное окружение (рекомендуется Python 3.11–3.14), активируйте его и выполните установку:
 
 ```bash
 python -m venv venv
@@ -63,7 +68,7 @@ venv\Scripts\activate
 # Linux / macOS:
 source venv/bin/activate
 
-pip install aiogram aiohttp groq python-dotenv
+pip install pyTelegramBotAPI python-dotenv groq
 ```
 
 ---
@@ -80,4 +85,5 @@ pip install aiogram aiohttp groq python-dotenv
 ```bash
 python run.py
 ```
+
 
