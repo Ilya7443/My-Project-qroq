@@ -2,7 +2,22 @@
 
 Telegram-бот на Python, объединяющий возможности искусственного интеллекта и управление Windows-компьютером через Telegram.
 
+
 <img width="1920" height="1080" alt="tg-bot_image" src="https://github.com/user-attachments/assets/fd1635b4-6298-4835-a8e0-49b263694887" />
+
+
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram-Bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-API-F55036?style=for-the-badge&logo=groq&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Development-orange?style=for-the-badge)
+
+![GitHub repo size](https://img.shields.io/github/repo-size/Ilya7443/My-Project-qroq?style=flat-square)
+![GitHub last commit](https://img.shields.io/github/last-commit/Ilya7443/My-Project-qroq?style=flat-square)
+![GitHub stars](https://img.shields.io/github/stars/Ilya7443/My-Project-qroq?style=flat-square)
+![GitHub forks](https://img.shields.io/github/forks/Ilya7443/My-Project-qroq?style=flat-square)  
+
+
 
 Проект использует **Groq API** для генерации ответов ИИ, **SQLite3** для хранения пользовательских данных и истории запросов, а также `pyTelegramBotAPI` для взаимодействия с Telegram Bot API.
 
