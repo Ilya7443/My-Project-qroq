@@ -6,16 +6,6 @@ pyTelegramBotAPI==4.37.1 — создание и управление Telegram-�
 python-dotenv==1.2.4 — загрузка переменных окружения из файла .env.
 groq==1.7.0 — подключение к Groq API для работы с искусственным интеллектом.
 
-Установка всех зависимостей одной командой:
-pip install -r requirements.txt
-
-Создание и активация виртуального окружения (Windows):
-python -m venv venv
-venv\Scripts\activate
-
-После активации виртуального окружения установите зависимости:
-pip install -r requirements.txt
-
 
 
 
